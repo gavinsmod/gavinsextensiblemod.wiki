@@ -1,3 +1,17 @@
-By enabling Auto Attack, the game will allow you to simply look at an entity, and you will begin attacking it. 
+## Auto Attack
 
-Chat command: `.autoattack`
+### Description
+
+Auto Attack allows the player to attack an entity automatically by looking at it.
+
+### Known Issues
+
+- None.
+
+### Settings
+
+- None.
+
+### Chat Command
+
+`.autoattack`
