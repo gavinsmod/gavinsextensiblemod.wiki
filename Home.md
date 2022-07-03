@@ -1,0 +1,1 @@
+Welcome to the gavins-mod wiki! Here you will be able to find useful information pertaining to the mod, such as settings and features.
