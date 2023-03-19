@@ -6,7 +6,7 @@ Auto Crit allows the player to automatically land a critical strike when attacki
 
 ### Known Issues
 
-- This feature currently does not work all the time.
+- None.
 
 ### Settings
 
