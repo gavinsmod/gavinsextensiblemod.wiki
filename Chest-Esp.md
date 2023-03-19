@@ -14,4 +14,4 @@ Draws a box around all chests within the radius of half the player's render dist
 
 ### Chat Command
 
-`CHATCOMMAND`
+`chestesp`
