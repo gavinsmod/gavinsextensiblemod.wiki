@@ -6,12 +6,17 @@ Mob Esp will draw a box around all mobs that are within a radius of one half of 
 
 ### Known Issues
 
-- None.
+- The UI is bad and needs to get reworked.
 
 ### Settings
 
-- Peaceful Mob ESP Color
-- Hostile Mob ESP Color
+<img width="1145" alt="image" src="https://github.com/user-attachments/assets/98de9aba-1f74-4fb4-939c-14c5320c62df" />
+
+- __Hostile Mob Color__: The color that hostile mob ESPs will be drawn with.
+- __Peaceful Mob ESP Color__: The color that peaceful mob ESPs will be drawn with.
+- __Enabled Only__: Whether to show mobs that are selected in the filter in the grid.
+- __Hostile Mobs__: Enable ESPs for hostile mobs.
+- __Peaceful Mobs__: Enable ESPs for peaceful mobs.
 
 ### Chat Command
 
