@@ -18,9 +18,6 @@
         * [Mob Tracer](Mob-Tracer)
         * [Furnace Tracer](Furnace-Tracer)
         * [Beehive Tracer](Beehive-Tracer)
-    * GUIs
-        * [Main Menu](Main-Menu)
-        * [Settings](Settings)
     * Miscellaneous
         * [Text Overlay](Text-Overlay)
         * [FPS Counter](Fps-Counter)
