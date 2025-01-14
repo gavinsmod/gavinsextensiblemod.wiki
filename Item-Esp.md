@@ -20,7 +20,7 @@ Item ESP will draw a box around items that are collectable.
 
 #### Filter Configuration
 
-<img width="1437" alt="image" src="https://github.com/user-attachments/assets/01987bfe-b50c-4012-b9ff-1323bf0995bb" />
+<img width="1440" alt="image" src="https://github.com/user-attachments/assets/6c7337ce-9dae-49a7-befc-b59974299828" />
 
 - __Name__: A purely cosmetic name that allows the user to label this filter.
 - __Filter__: A string literal or a regex pattern to detect items.
