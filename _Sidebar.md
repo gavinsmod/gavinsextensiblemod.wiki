@@ -11,6 +11,9 @@
         * [Furnace Esp](Furnace-Esp)
         * [Beehive Esp](Beehive-Esp)
         * [Block Esp](Block-Esp)
+        * [Cave Esp](Cave-Esp)
+        * [Ore Esp](Ore-Esp.md)
+        * [Sign Esp](Sign-Esp)
     * Tracers
         * [Chest Tracer](Chest-Tracer)
         * [Item Tracer](Item-Tracer)
