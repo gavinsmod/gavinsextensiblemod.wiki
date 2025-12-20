@@ -12,7 +12,7 @@
         * [Beehive Esp](Beehive-Esp)
         * [Block Esp](Block-Esp)
         * [Cave Esp](Cave-Esp)
-        * [Ore Esp](Ore-Esp.md)
+        * [Ore Esp](Ore-Esp)
         * [Sign Esp](Sign-Esp)
     * Tracers
         * [Chest Tracer](Chest-Tracer)
